@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.12'",
@@ -443,11 +443,11 @@ wheels = [
 
 [[package]]
 name = "certifi"
-version = "2025.4.26"
+version = "2026.10.18"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e8/9e/c05b3920a3b7d20d3d3310465f50348e5b3694f4f88c6daf736eef3024c4/certifi-2025.4.26.tar.gz", hash = "sha256:0a816057ea3cdefcef70270d2c515e4506bbc954f417fa5ade2021213bb8f0c6", size = 160705, upload-time = "2025-04-26T02:12:29.51Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7e/eb/a2aa1ac3ea30dd3f30ca57f40232138b6b0040719316ecb85daf61167771/certifi-2026.10.18.tar.gz", hash = "sha256:b9995d97b64d0431a5af837d8ca8cd6238104d1f319f04bd93ea43124d6c861e", size = 135227, upload-time = "2026-10-18T16:21:07.655Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4a/7e/3db2bd1b1f9e95f7cddca6d6e75e2f2bd9f51b1246e546d88addca0106bd/certifi-2025.4.26-py3-none-any.whl", hash = "sha256:30350364dfe371162649852c63336a15c70c6510c2ad5015b21c2345311805f3", size = 159618, upload-time = "2025-04-26T02:12:27.662Z" },
+    { url = "https://files.pythonhosted.org/packages/08/ba/95dd616042484f7c83a06974388b37b837732740ee70bc5dc715b5fcd55a/certifi-2026.10.18-py3-none-any.whl", hash = "sha256:73191c47aaa79da394e8fee2dbc2ec827432cab56311122c9e47abf79e390f62", size = 134093, upload-time = "2026-10-18T16:21:06.276Z" },
 ]
 
 [[package]]
@@ -847,11 +847,11 @@ dependencies = [
     { name = "compatibility-api" },
     { name = "docker" },
     { name = "matplotlib" },
-    { name = "preparedness-turn-completer" },
     { name = "nanoeval" },
     { name = "nanoeval-alcatraz" },
     { name = "openai" },
     { name = "pre-commit" },
+    { name = "preparedness-turn-completer" },
     { name = "pytest-asyncio" },
     { name = "pytest-html" },
     { name = "python-dateutil" },
@@ -881,11 +881,11 @@ requires-dist = [
     { name = "compatibility-api", editable = "../common/compatibility_api" },
     { name = "docker", specifier = ">=7.1.0" },
     { name = "matplotlib", specifier = ">=3.10.0" },
-    { name = "preparedness-turn-completer", editable = "../common/preparedness_turn_completer" },
     { name = "nanoeval", editable = "../common/nanoeval" },
     { name = "nanoeval-alcatraz", editable = "../common/nanoeval_alcatraz" },
     { name = "openai", specifier = ">=1.97.0" },
     { name = "pre-commit", specifier = ">=4.1.0" },
+    { name = "preparedness-turn-completer", editable = "../common/preparedness_turn_completer" },
     { name = "pytest-asyncio", specifier = ">=0.24.0" },
     { name = "pytest-html", specifier = ">=4.1.1" },
     { name = "python-dateutil", specifier = ">=2.9.0" },
@@ -1701,37 +1701,6 @@ wheels = [
 ]
 
 [[package]]
-name = "preparedness-turn-completer"
-version = "0.1.0"
-source = { editable = "../common/preparedness_turn_completer" }
-dependencies = [
-    { name = "chz" },
-    { name = "openai" },
-    { name = "structlog" },
-    { name = "tenacity" },
-    { name = "tiktoken" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "chz" },
-    { name = "openai", specifier = "==1.99.9" },
-    { name = "structlog" },
-    { name = "tenacity" },
-    { name = "tiktoken" },
-]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "mypy", specifier = ">=1.15.0" },
-    { name = "poethepoet", specifier = ">=0.34.0" },
-    { name = "pre-commit", specifier = ">=4.2.0" },
-    { name = "pytest", specifier = ">=8.4.1" },
-    { name = "pytest-xdist", extras = ["psutil"], specifier = ">=3.8.0" },
-    { name = "ruff", specifier = ">=0.11.10" },
-]
-
-[[package]]
 name = "more-itertools"
 version = "10.7.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2277,6 +2246,37 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/08/39/679ca9b26c7bb2999ff122d50faa301e49af82ca9c066ec061cfbc0c6784/pre_commit-4.2.0.tar.gz", hash = "sha256:601283b9757afd87d40c4c4a9b2b5de9637a8ea02eaff7adc2d0fb4e04841146", size = 193424, upload-time = "2025-03-18T21:35:20.987Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/88/74/a88bf1b1efeae488a0c0b7bdf71429c313722d1fc0f377537fbe554e6180/pre_commit-4.2.0-py2.py3-none-any.whl", hash = "sha256:a009ca7205f1eb497d10b845e52c838a98b6cdd2102a6c8e4540e94ee75c58bd", size = 220707, upload-time = "2025-03-18T21:35:19.343Z" },
+]
+
+[[package]]
+name = "preparedness-turn-completer"
+version = "0.1.0"
+source = { editable = "../common/preparedness_turn_completer" }
+dependencies = [
+    { name = "chz" },
+    { name = "openai" },
+    { name = "structlog" },
+    { name = "tenacity" },
+    { name = "tiktoken" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "chz" },
+    { name = "openai", specifier = "==1.99.9" },
+    { name = "structlog" },
+    { name = "tenacity" },
+    { name = "tiktoken" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "mypy", specifier = ">=1.15.0" },
+    { name = "poethepoet", specifier = ">=0.34.0" },
+    { name = "pre-commit", specifier = ">=4.2.0" },
+    { name = "pytest", specifier = ">=8.4.1" },
+    { name = "pytest-xdist", extras = ["psutil"], specifier = ">=3.8.0" },
+    { name = "ruff", specifier = ">=0.11.10" },
 ]
 
 [[package]]
